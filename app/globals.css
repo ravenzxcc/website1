@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #000000;
+  --color-secondary: #1a1a1a;
+  --color-accent-blue: #7dd3fc;
+  --color-accent-pink: #f9a8d4;
+  --color-accent-lavender: #c084fc;
+}
+
+html, body {
+  background-color: #000000;
+  color: #ffffff;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(192, 132, 252, 0.3);
+  color: #ffffff;
+}
+
+.glass-panel {
+  background: rgba(26, 26, 26, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
